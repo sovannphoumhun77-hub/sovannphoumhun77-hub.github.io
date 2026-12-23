@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 875" width="1400" height="875" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1400" y2="875" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7FAFF" />
+      <stop offset="55%" stop-color="#EDF4FE" />
+      <stop offset="100%" stop-color="#E3EEFD" />
+    </linearGradient>
+    <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.01" />
+    </linearGradient>
+    <linearGradient id="blueBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="goldGem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#0F172A" flood-opacity="0.16" />
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1D4ED8" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Ice-blue minimalist studio backdrop matching CamShield preview -->
+  <rect width="1400" height="875" fill="url(#studioBg)" />
+  <circle cx="1180" cy="140" r="260" fill="#2563EB" fill-opacity="0.05" />
+  <circle cx="220" cy="740" r="240" fill="#F59E0B" fill-opacity="0.05" />
+
+  <!-- Floating Tablet / Web Dashboard Frame -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="96" width="1140" height="683" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+
+    <!-- Top Dark-Navy Header Bar -->
+    <path d="M130 118C130 105.85 139.85 96 152 96H1248C1260.15 96 1270 105.85 1270 118V178H130V118Z" fill="#071022" />
+
+    <!-- Window Dots -->
+    <circle cx="164" cy="122" r="5" fill="#475569" />
+    <circle cx="182" cy="122" r="5" fill="#475569" />
+    <circle cx="200" cy="122" r="5" fill="#475569" />
+
+    <!-- Gem Logo + App Title -->
+    <g transform="translate(160, 140)">
+      <polygon points="12,0 24,8 12,24 0,8" fill="url(#goldGem)" />
+      <polygon points="12,0 18,8 12,24 6,8" fill="#FDE68A" fill-opacity="0.45" />
+    </g>
+    <text x="196" y="159" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3">Jewelry Shop POS</text>
+
+    <!-- Live Store Pill -->
+    <rect x="394" y="138" width="120" height="28" rx="14" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-opacity="0.45" />
+    <circle cx="412" cy="152" r="4.5" fill="#34D399" />
+    <text x="424" y="156" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">LIVE STORE</text>
+
+    <!-- Header Right Date & Status -->
+    <text x="1032" y="157" fill="#94A3B8" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="600">Daily Cashflow Report</text>
+    <rect x="1196" y="138" width="46" height="28" rx="8" fill="#1E293B" stroke="#334155" />
+    <text x="1209" y="156" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">KH</text>
+
+    <!-- 3 KPI Stat Cards -->
+    <!-- Card 1: Daily Sales -->
+    <rect x="166" y="206" width="336" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="192" y="236" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" letter-spacing="1.2">DAILY SALES</text>
+    <text x="192" y="284" fill="#071022" font-family="Inter, -apple-system, sans-serif" font-size="36" font-weight="800">$4,820</text>
+    <rect x="392" y="256" width="84" height="28" rx="14" fill="#DCFCE7" />
+    <text x="408" y="275" fill="#15803D" font-family="Inter, sans-serif" font-size="13" font-weight="700">+14.2%</text>
+
+    <!-- Card 2: Expenses -->
+    <rect x="532" y="206" width="336" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="558" y="236" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" letter-spacing="1.2">EXPENSES</text>
+    <text x="558" y="284" fill="#071022" font-family="Inter, -apple-system, sans-serif" font-size="36" font-weight="800">$1,150</text>
+    <rect x="748" y="256" width="94" height="28" rx="14" fill="#FEF3C7" />
+    <text x="763" y="275" fill="#B45309" font-family="Inter, sans-serif" font-size="13" font-weight="700">Stock &amp; Ops</text>
+
+    <!-- Card 3: Net Cashflow -->
+    <rect x="898" y="206" width="336" height="114" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5" />
+    <text x="924" y="236" fill="#1D4ED8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" letter-spacing="1.2">NET CASHFLOW</text>
+    <text x="924" y="284" fill="#1D4ED8" font-family="Inter, -apple-system, sans-serif" font-size="36" font-weight="800">+$3,670</text>
+    <rect x="1122" y="256" width="86" height="28" rx="14" fill="#DBEAFE" />
+    <text x="1138" y="275" fill="#1D4ED8" font-family="Inter, sans-serif" font-size="13" font-weight="700">Balanced</text>
+
+    <!-- Left Main Panel: Cashflow & Sales Trend Chart -->
+    <rect x="166" y="346" width="620" height="398" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="194" y="384" fill="#071022" font-family="Inter, -apple-system, sans-serif" font-size="18" font-weight="800">Cashflow &amp; Sales Trend</text>
+    <text x="194" y="406" fill="#64748B" font-family="Inter, sans-serif" font-size="13">Weekly revenue vs. expenses summary</text>
+
+    <!-- Legend -->
+    <circle cx="634" cy="378" r="5" fill="#2563EB" />
+    <text x="646" y="383" fill="#475569" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Sales</text>
+    <circle cx="702" cy="378" r="5" fill="#F59E0B" />
+    <text x="714" y="383" fill="#475569" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Net</text>
+
+    <!-- Chart Gridlines -->
+    <g stroke="#F1F5F9" stroke-width="1.5">
+      <line x1="194" y1="452" x2="758" y2="452" />
+      <line x1="194" y1="512" x2="758" y2="512" />
+      <line x1="194" y1="572" x2="758" y2="572" />
+      <line x1="194" y1="632" x2="758" y2="632" />
+      <line x1="194" y1="692" x2="758" y2="692" />
+    </g>
+
+    <!-- Area Under Sales Curve -->
+    <path d="M194 646 C260 622, 300 562, 376 570 C452 578, 496 490, 568 498 C640 506, 688 446, 758 438 L758 692 L194 692 Z" fill="url(#areaFill)" />
+
+    <!-- Sales Curve (Royal Blue) -->
+    <path d="M194 646 C260 622, 300 562, 376 570 C452 578, 496 490, 568 498 C640 506, 688 446, 758 438" stroke="#2563EB" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Net Cashflow Curve (Warm Gold) -->
+    <path d="M194 670 C264 654, 312 608, 376 614 C448 620, 500 552, 568 558 C640 564, 692 518, 758 504" stroke="#F59E0B" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round" />
+
+    <!-- Highlight Node -->
+    <line x1="568" y1="498" x2="568" y2="692" stroke="#93C5FD" stroke-width="1.5" stroke-dasharray="4 4" />
+    <circle cx="568" cy="498" r="7" fill="#2563EB" stroke="#FFFFFF" stroke-width="3" />
+    <rect x="498" y="454" width="142" height="32" rx="8" fill="#071022" />
+    <text x="515" y="475" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Peak · $4,820</text>
+
+    <!-- X Axis Labels -->
+    <g fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">
+      <text x="194" y="720">MON</text>
+      <text x="288" y="720">TUE</text>
+      <text x="382" y="720">WED</text>
+      <text x="476" y="720">THU</text>
+      <text x="570" y="720">FRI</text>
+      <text x="664" y="720">SAT</text>
+      <text x="734" y="720">SUN</text>
+    </g>
+
+    <!-- Right Panel: Recent Transactions + New Sale CTA -->
+    <rect x="812" y="346" width="422" height="398" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="840" y="384" fill="#071022" font-family="Inter, -apple-system, sans-serif" font-size="18" font-weight="800">Recent Transactions</text>
+    <text x="840" y="406" fill="#64748B" font-family="Inter, sans-serif" font-size="13">Tracked items &amp; instant receipts</text>
+
+    <!-- Row 1 -->
+    <rect x="840" y="428" width="366" height="68" rx="12" fill="#F8FAFC" stroke="#E2E8F0" />
+    <rect x="856" y="444" width="36" height="36" rx="10" fill="#FEF3C7" />
+    <polygon points="874,452 883,459 874,472 865,459" fill="#D97706" />
+    <text x="906" y="459" fill="#071022" font-family="Inter, sans-serif" font-size="15" font-weight="700">Gold Ring 18K</text>
+    <text x="906" y="479" fill="#64748B" font-family="Inter, sans-serif" font-size="12">Receipt #POS-1042 · Paid</text>
+    <text x="1136" y="468" fill="#1D4ED8" font-family="Inter, sans-serif" font-size="16" font-weight="800">$680</text>
+
+    <!-- Row 2 -->
+    <rect x="840" y="508" width="366" height="68" rx="12" fill="#F8FAFC" stroke="#E2E8F0" />
+    <rect x="856" y="524" width="36" height="36" rx="10" fill="#DBEAFE" />
+    <polygon points="874,532 883,539 874,552 865,539" fill="#2563EB" />
+    <text x="906" y="539" fill="#071022" font-family="Inter, sans-serif" font-size="15" font-weight="700">Diamond Necklace</text>
+    <text x="906" y="559" fill="#64748B" font-family="Inter, sans-serif" font-size="12">Receipt #POS-1041 · Paid</text>
+    <text x="1122" y="548" fill="#1D4ED8" font-family="Inter, sans-serif" font-size="16" font-weight="800">$2,450</text>
+
+    <!-- Row 3 -->
+    <rect x="840" y="588" width="366" height="68" rx="12" fill="#F8FAFC" stroke="#E2E8F0" />
+    <rect x="856" y="604" width="36" height="36" rx="10" fill="#FEF3C7" />
+    <polygon points="874,612 883,619 874,632 865,619" fill="#D97706" />
+    <text x="906" y="619" fill="#071022" font-family="Inter, sans-serif" font-size="15" font-weight="700">Gold Bracelet 24K</text>
+    <text x="906" y="639" fill="#64748B" font-family="Inter, sans-serif" font-size="12">Receipt #POS-1040 · Paid</text>
+    <text x="1122" y="628" fill="#1D4ED8" font-family="Inter, sans-serif" font-size="16" font-weight="800">$1,690</text>
+
+    <!-- Primary CTA Button -->
+    <rect x="840" y="674" width="366" height="48" rx="12" fill="url(#blueBtn)" />
+    <text x="975" y="704" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="15.5" font-weight="700">+ New Sale</text>
+  </g>
+</svg>
